@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.development.local
+config/settings.json
+config/state.json
+*.log

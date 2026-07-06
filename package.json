@@ -1,0 +1,27 @@
+{
+  "name": "mexc-scalp-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Скальп-бот для MEXC Futures: торговля от плотностей стакана, управление через Telegram",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "grammy": "^1.44.0",
+    "mexc-futures-sdk": "^1.6.2",
+    "ws": "^8.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.23.0",
+    "typescript": "^6.0.3"
+  }
+}
